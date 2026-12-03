@@ -11,14 +11,14 @@
 ###
 
 <p align="left">
- 🔭 I’m currently working on FullStack Developer
+ 🔭 Eu atualmente trabalho como Suporte PL e busco oportunidades e desafios para me tornar um programador.
 
- 🌱 I’m currently learning **Java, Spring, JUnit5**
+ 🌱 Atualmente estudo **Java, Spring, JUnit5**
   </p>
 
 ###
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Da um oi lá:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/victor-coelho-018792290/" target="blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="40" alt="linkedin logo" />
 <a href="https://instagram.com/_ofc_.victor" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="40" alt="insta logo"/></a>
@@ -26,7 +26,7 @@
 
 ###
 
-<h2 align="left">Languages and Tools:</h2>
+<h2 align="left">Tecnologias:</h2>
 
 ###
 
